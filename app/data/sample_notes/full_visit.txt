@@ -1,0 +1,18 @@
+POST-VISIT NOTE  (SYNTHETIC — no real patient data)
+Patient: James Okafor, DOB 1955-09-22, MRN SYN-01982
+Preferred pharmacy: Walgreens #5567, 88 Oak Ave
+Contact: email james.okafor@example.com, mobile +1-555-0147
+Allergies: none known
+Current meds: warfarin 5 mg daily (atrial fibrillation)
+Visit date: 2026-07-06
+
+Assessment: Follow-up for atrial fibrillation; new suspicious skin lesion on left
+forearm; symptoms of hypothyroidism.
+
+Plan:
+- Start levothyroxine 50 mcg PO once daily.
+- Add amiodarone 200 mg PO once daily for rhythm control.
+- Order CBC and PT/INR (patient is on warfarin — monitor closely).
+- Order TSH and free T4.
+- Punch biopsy of left forearm lesion; schedule with dermatology.
+- Follow up in clinic in 2 weeks to review labs and biopsy results.

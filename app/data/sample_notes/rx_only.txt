@@ -1,0 +1,13 @@
+POST-VISIT NOTE  (SYNTHETIC — no real patient data)
+Patient: Maria Alvarez, DOB 1968-03-11, MRN SYN-00417
+Preferred pharmacy: CVS #1234, 500 Elm St
+Allergies: penicillin (rash)
+Visit date: 2026-07-06
+
+Assessment: Newly diagnosed stage 1 hypertension. BP 148/94 today.
+
+Plan:
+- Start lisinopril 10 mg PO once daily for blood pressure control.
+- Patient counseled on low-sodium diet.
+- No labs or imaging ordered today.
+- Return to clinic in 4 weeks for BP recheck.

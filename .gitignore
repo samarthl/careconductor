@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+.venv*/
+
+# Secrets & environment — commit .env.example only, never the real .env
+.env
+!.env.example
+*.pem
+*-key.json
+credentials*.json
+
+# Runtime output (mock emails/SMS + pharmacy audit log)
+outbox/
+
+# Agents CLI / ADK working dirs
+.adk/
+.agents-cli-scripts/
+.google-agents-cli/
+
+# Editors & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
